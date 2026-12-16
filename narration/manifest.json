@@ -332,6 +332,69 @@
       "audio": "audio/006-07.mp3",
       "sha256": "f8970d49e35def96358f05df09ce85667f84372a681f84ccb5599607b9109cc0",
       "words": 662
+    },
+    {
+      "id": "007-01",
+      "title": "The Canaveral Barge Canal and the Lock Built for a Moon Rocket",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-01.txt",
+      "audio": "audio/007-01.mp3",
+      "sha256": "a7d1ba1ae6d761950032f670af0f162f903e949cfc9dd70f82768c37c500e374",
+      "words": 585
+    },
+    {
+      "id": "007-02",
+      "title": "The Schoolhouse and Sunday Meeting Place at City Point",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-02.txt",
+      "audio": "audio/007-02.mp3",
+      "sha256": "e8a689c85c137d511353960e83bbf126a41cb940d21dc53865728541ba83cb69",
+      "words": 528
+    },
+    {
+      "id": "007-03",
+      "title": "The Crossing at Addison Point and the Houses of Merritt Island",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-03.txt",
+      "audio": "audio/007-03.mp3",
+      "sha256": "34a511481508c9876d38af6f2ce7ae96c8d40001bf78af7b39933112acef243d",
+      "words": 572
+    },
+    {
+      "id": "007-04",
+      "title": "How the Kennedy Space Center Became a Wildlife Refuge",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-04.txt",
+      "audio": "audio/007-04.mp3",
+      "sha256": "5934c22236879900d6bb3f6f20ac4eaf68790e447c0e5449a979d3132f824541",
+      "words": 584
+    },
+    {
+      "id": "007-05",
+      "title": "The Florida Scrub-Jays of the Kennedy Space Center",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-05.txt",
+      "audio": "audio/007-05.mp3",
+      "sha256": "6a6ef69480a6553f4726e687495c88eb5a13b875ac280a29cfe098ef8273e04c",
+      "words": 590
+    },
+    {
+      "id": "007-06",
+      "title": "The View of NASA’s Vehicle Assembly Building from the Indian River",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-06.txt",
+      "audio": "audio/007-06.mp3",
+      "sha256": "e93bf940d121aba6d23a0457df37a1da31cb5537a2c836df1875233958ce6b58",
+      "words": 629
+    },
+    {
+      "id": "007-07",
+      "title": "Sand Point and the Steamboat Wharf at Titusville",
+      "source": "manuscript/007.md",
+      "transcript": "narration/transcripts/007-07.txt",
+      "audio": "audio/007-07.mp3",
+      "sha256": "9f3ec4c8bd0e305b73b3d0c0477d6b515e6651f870618e6a476b4625cdea11b9",
+      "words": 598
     }
   ]
 }
