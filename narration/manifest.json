@@ -269,6 +269,69 @@
       "audio": "audio/005-06.mp3",
       "sha256": "eab65d90ecc87e61beccbff40777052bdd1f394ab3937956cd9ed73271425ebe",
       "words": 748
+    },
+    {
+      "id": "006-01",
+      "title": "The Tracks on the Beach at Archie Carr National Wildlife Refuge",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-01.txt",
+      "audio": "audio/006-01.mp3",
+      "sha256": "92f5d13e50185dfa79a9db709336dddbd0a4642cae76923441bbfdb82ae40fd2",
+      "words": 671
+    },
+    {
+      "id": "006-02",
+      "title": "How the Lumber for the Bensen House Came to Grant by Riverboat",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-02.txt",
+      "audio": "audio/006-02.mp3",
+      "sha256": "0351edc2e0df8ab148d6cb0eaa385f0dc778390c0ec45f9c4c1caded510f594c",
+      "words": 463
+    },
+    {
+      "id": "006-03",
+      "title": "Turkey Creek and the Fresh Water of Palm Bay",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-03.txt",
+      "audio": "audio/006-03.mp3",
+      "sha256": "e9d966d2ad880667e1ed31d9146e9057fefb40dad67511efb71c6d666bcffa5e",
+      "words": 536
+    },
+    {
+      "id": "006-04",
+      "title": "Peter Wright and the Sailing Mailboats of Crane Creek",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-04.txt",
+      "audio": "audio/006-04.mp3",
+      "sha256": "860cac083a2f3801168e2d7fbe73c9658703c43e8d670fed4ea90158057c8957",
+      "words": 581
+    },
+    {
+      "id": "006-05",
+      "title": "The Two Rivers at the Southern End of Merritt Island",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-05.txt",
+      "audio": "audio/006-05.mp3",
+      "sha256": "09db26c1471024d09ed60ea95dea4c4b6b7c0822592dec5580f31ca4af9651a3",
+      "words": 539
+    },
+    {
+      "id": "006-06",
+      "title": "The Coquina Ledges and Winter Hotels of Rockledge",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-06.txt",
+      "audio": "audio/006-06.mp3",
+      "sha256": "fcb69e20363d7b484c6be1482a5ec9b9ddae825463100e6aaee693e15da85927",
+      "words": 578
+    },
+    {
+      "id": "006-07",
+      "title": "The Willard Wharf and the Beginnings of Cocoa Village",
+      "source": "manuscript/006.md",
+      "transcript": "narration/transcripts/006-07.txt",
+      "audio": "audio/006-07.mp3",
+      "sha256": "f8970d49e35def96358f05df09ce85667f84372a681f84ccb5599607b9109cc0",
+      "words": 662
     }
   ]
 }
