@@ -467,6 +467,87 @@
       "audio": "audio/008-08.mp3",
       "sha256": "57dd3375fc962be27d8ab61be89c0ecc8ee6134daa83bf9f0313a0bbb29292ae",
       "words": 714
+    },
+    {
+      "id": "009-01",
+      "title": "Stephen Crane and the Light at Ponce Inlet",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-01.txt",
+      "audio": "audio/009-01.mp3",
+      "sha256": "5434ac8321dedd6571f313570281ea561635a892e03221a3bb219edb7c637f2b",
+      "words": 623
+    },
+    {
+      "id": "009-02",
+      "title": "A Ball Game on City Island in Daytona Beach",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-02.txt",
+      "audio": "audio/009-02.mp3",
+      "sha256": "21fd414c81f3bff930c442775232a44c2c353e030916c71383243cb782eab6f0",
+      "words": 607
+    },
+    {
+      "id": "009-03",
+      "title": "Where the Tomoka River Enters the Halifax",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-03.txt",
+      "audio": "audio/009-03.mp3",
+      "sha256": "1af80b1be1aa72bfbc168a5c827c408568a96f28da7233fe8a4eaba9a89cfbdb",
+      "words": 542
+    },
+    {
+      "id": "009-04",
+      "title": "The Canal That Became a Road at North Peninsula State Park",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-04.txt",
+      "audio": "audio/009-04.mp3",
+      "sha256": "0a1a30500a1181f7b3e8646eeae0a4cd55de49bd33a631725b84c7a207e99000",
+      "words": 513
+    },
+    {
+      "id": "009-05",
+      "title": "The Garden on the Matanzas River and the Movie Studio at Marineland",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-05.txt",
+      "audio": "audio/009-05.mp3",
+      "sha256": "ddbd4e9b9308d74463626f7adfe97b14f6963c597cb842ca4c1398a19b4af25d",
+      "words": 577
+    },
+    {
+      "id": "009-06",
+      "title": "The Two Shores of Matanzas Inlet",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-06.txt",
+      "audio": "audio/009-06.mp3",
+      "sha256": "3890a07673c9e5f1f4719329e9ba06e2cd0ff26d3e918fda935b35584422c06d",
+      "words": 573
+    },
+    {
+      "id": "009-07",
+      "title": "The Long Way Around Anastasia Island to St. Augustine",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-07.txt",
+      "audio": "audio/009-07.mp3",
+      "sha256": "287f892a00d1ae6df7b2b44f945c423659ad22af696ca4097a66535b90b0ff4f",
+      "words": 525
+    },
+    {
+      "id": "009-08",
+      "title": "The Menorcans of St. Augustine and the Book They Brought from New Smyrna",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-08.txt",
+      "audio": "audio/009-08.mp3",
+      "sha256": "715a294902fe9d6bf38c4b028a2a502988e4b04724e172e33c62a5e9c777340a",
+      "words": 631
+    },
+    {
+      "id": "009-09",
+      "title": "The Men Who Cut the Shell Stone for the Castillo de San Marcos",
+      "source": "manuscript/009.md",
+      "transcript": "narration/transcripts/009-09.txt",
+      "audio": "audio/009-09.mp3",
+      "sha256": "694b97e240f724696de6fa220dcabad089d84c25484d12fd670173aedba887f1",
+      "words": 758
     }
   ]
 }
