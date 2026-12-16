@@ -548,6 +548,96 @@
       "audio": "audio/009-09.mp3",
       "sha256": "694b97e240f724696de6fa220dcabad089d84c25484d12fd670173aedba887f1",
       "words": 758
+    },
+    {
+      "id": "010-01",
+      "title": "The Journey South to Freedom at Fort Mose",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-01.txt",
+      "audio": "audio/010-01.mp3",
+      "sha256": "c133184f97b856f9ece6c0bb174967e6afe823b355787cca81ab8f1629127e3e",
+      "words": 534
+    },
+    {
+      "id": "010-02",
+      "title": "The Rise and Fall of the Salt Marsh on the Tolomato River",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-02.txt",
+      "audio": "audio/010-02.mp3",
+      "sha256": "0ecd9d8cabe0bb954a781e1b692afa1ba52935cce4af6fa939c638dd8dd4ccab",
+      "words": 449
+    },
+    {
+      "id": "010-03",
+      "title": "How the Palm Valley Canal Joined Two Florida Rivers",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-03.txt",
+      "audio": "audio/010-03.mp3",
+      "sha256": "e0be81c1780eb088fbe9b4cfbb6fd71d34770d6784864faedf22d615e8ad1a12",
+      "words": 587
+    },
+    {
+      "id": "010-04",
+      "title": "Where the Intracoastal Waterway Crosses the St. Johns River at Jacksonville",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-04.txt",
+      "audio": "audio/010-04.mp3",
+      "sha256": "d1b26ed2a2b3c3b27c85d4b17cb951d401b9a1d9cb326c71b35375d10d6d24ce",
+      "words": 520
+    },
+    {
+      "id": "010-05",
+      "title": "The People Who Built the Shell Houses on Fort George Island",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-05.txt",
+      "audio": "audio/010-05.mp3",
+      "sha256": "e3ddf12b2488a3567f3c94ca66d829f6a38c760d2f148d12b73eaea59d54989a",
+      "words": 592
+    },
+    {
+      "id": "010-06",
+      "title": "Fishing on the Wing at Nassau Sound",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-06.txt",
+      "audio": "audio/010-06.mp3",
+      "sha256": "11581a749bbad29f936c4fc72934acbebab690a70a37867d27e5a8a462edf7d3",
+      "words": 487
+    },
+    {
+      "id": "010-07",
+      "title": "American Beach on the Far Side of the South Amelia River",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-07.txt",
+      "audio": "audio/010-07.mp3",
+      "sha256": "94861ba48bcd15faec4adcfdb5329082db789709e4e392f8b6561ab93f6feda3",
+      "words": 501
+    },
+    {
+      "id": "010-08",
+      "title": "The Railroad Across Florida from Fernandina to Cedar Key",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-08.txt",
+      "audio": "audio/010-08.mp3",
+      "sha256": "f3ad4bf6bdc96192a7ddc528fb42afb4aae7b847d0eab67baea35b003c35091d",
+      "words": 429
+    },
+    {
+      "id": "010-09",
+      "title": "The Fernandina Mills That Turned Pine Trees into Paper and Rayon",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-09.txt",
+      "audio": "audio/010-09.mp3",
+      "sha256": "ac80d77360c322e1f165ca10d2cf4c2d08e02c37f2bb6d105d0df59ddcfb278c",
+      "words": 497
+    },
+    {
+      "id": "010-10",
+      "title": "The Shrimp Boats and Net Makers of Fernandina Beach",
+      "source": "manuscript/010.md",
+      "transcript": "narration/transcripts/010-10.txt",
+      "audio": "audio/010-10.mp3",
+      "sha256": "c03306fba1a5bfe7d121d799a4cf4c5c5c35db8037098cd253bed5c2920b6b5d",
+      "words": 734
     }
   ]
 }
