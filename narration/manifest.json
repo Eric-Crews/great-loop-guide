@@ -215,6 +215,60 @@
       "audio": "audio/004-06.mp3",
       "sha256": "c97de15f38de5e291c8ff26cee1fdd67d248dc03d24e9e80fa30451dc74805f0",
       "words": 578
+    },
+    {
+      "id": "005-01",
+      "title": "From the Vero Beach Moorings into the Narrows of the Indian River",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-01.txt",
+      "audio": "audio/005-01.mp3",
+      "sha256": "62cd710177a8b582984c0a669402bcc8e27e75b85a6a25abd4f1b8e85eac7c7f",
+      "words": 576
+    },
+    {
+      "id": "005-02",
+      "title": "The Winter Beach Bridge and the Road to Jones’ Pier",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-02.txt",
+      "audio": "audio/005-02.mp3",
+      "sha256": "09d3d9be6c1ded30ff77706de2bf259a8d9f14228940cf1fddf1f68d4a0a1eee",
+      "words": 523
+    },
+    {
+      "id": "005-03",
+      "title": "Wabasso Bridge and the Citrus Groves of Orchid Island",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-03.txt",
+      "audio": "audio/005-03.mp3",
+      "sha256": "64f8741ed57ed2c42bf60e17bf79ab5db44bf387e47ad2ca5150c2224f3f7273",
+      "words": 630
+    },
+    {
+      "id": "005-04",
+      "title": "Paul Kroegel and the Birds of Pelican Island",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-04.txt",
+      "audio": "audio/005-04.mp3",
+      "sha256": "97c6042aad950b6aede521482a607450398a36b0cbf2d557ab7658238ba961d3",
+      "words": 846
+    },
+    {
+      "id": "005-05",
+      "title": "The Icehouse at the End of a Dock in Sebastian",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-05.txt",
+      "audio": "audio/005-05.mp3",
+      "sha256": "b98b23ef17c378857fb153b11c7d794c4ee0d6d03663c537f781ff2eb8dff8a6",
+      "words": 495
+    },
+    {
+      "id": "005-06",
+      "title": "Why Sebastian Inlet Kept Closing on the Florida Coast",
+      "source": "manuscript/005.md",
+      "transcript": "narration/transcripts/005-06.txt",
+      "audio": "audio/005-06.mp3",
+      "sha256": "eab65d90ecc87e61beccbff40777052bdd1f394ab3937956cd9ed73271425ebe",
+      "words": 748
     }
   ]
 }
