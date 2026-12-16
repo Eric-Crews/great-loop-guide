@@ -161,6 +161,60 @@
       "audio": "audio/003-06.mp3",
       "sha256": "0cf7c1a01f301a1a3b396910500d83d97a85e42fbc944815272d5bceb5830971",
       "words": 609
+    },
+    {
+      "id": "004-01",
+      "title": "The Islands Along the Intracoastal Waterway North of Fort Pierce",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-01.txt",
+      "audio": "audio/004-01.mp3",
+      "sha256": "4580dd53e7bc40e54ee12b5bd9c9b4cb3ddbde8aef0936d169dbced0904032a7",
+      "words": 568
+    },
+    {
+      "id": "004-02",
+      "title": "How Red Mangroves Take Root in the Indian River Lagoon",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-02.txt",
+      "audio": "audio/004-02.mp3",
+      "sha256": "a77707305dab8507d32261db1b11a3d4c9f06166fc0ccae0954b6324286375c2",
+      "words": 594
+    },
+    {
+      "id": "004-03",
+      "title": "Harbor Branch and the Men Who Built a Window on the Deep Atlantic",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-03.txt",
+      "audio": "audio/004-03.mp3",
+      "sha256": "4f3f0fce22099105fb3b1c02011ed2f46ecb06edd081be371cb587b21b5fc218",
+      "words": 590
+    },
+    {
+      "id": "004-04",
+      "title": "Where the Indian River Narrows South of Vero Beach",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-04.txt",
+      "audio": "audio/004-04.mp3",
+      "sha256": "bbd3e6fa281ca812b0a811ca8c87eb6bf707dbba9b059ae3b8731b9ff382d288",
+      "words": 462
+    },
+    {
+      "id": "004-05",
+      "title": "Counting the Nesting Birds of Riomar Island",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-05.txt",
+      "audio": "audio/004-05.mp3",
+      "sha256": "ab7d8933bfe206487154e720649110749352895403533640f74262f0bf796eff",
+      "words": 774
+    },
+    {
+      "id": "004-06",
+      "title": "The Old Bridge at Royal Palm Pointe and the Moorings of Vero Beach",
+      "source": "manuscript/004.md",
+      "transcript": "narration/transcripts/004-06.txt",
+      "audio": "audio/004-06.mp3",
+      "sha256": "c97de15f38de5e291c8ff26cee1fdd67d248dc03d24e9e80fa30451dc74805f0",
+      "words": 578
     }
   ]
 }
