@@ -395,6 +395,78 @@
       "audio": "audio/007-07.mp3",
       "sha256": "9f3ec4c8bd0e305b73b3d0c0477d6b515e6651f870618e6a476b4625cdea11b9",
       "words": 598
+    },
+    {
+      "id": "008-01",
+      "title": "The Railroad Across the Indian River at Titusville",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-01.txt",
+      "audio": "audio/008-01.mp3",
+      "sha256": "bd51b53dbe2f8b145c82e5848b4afaa7c645eaa326a21f31404b8a06d659be4f",
+      "words": 470
+    },
+    {
+      "id": "008-02",
+      "title": "The Carry Between the Indian River and Mosquito Lagoon",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-02.txt",
+      "audio": "audio/008-02.mp3",
+      "sha256": "7c233f97a414170b2ca26210336dfb8b159ee58a7e4cd399f434d487f3d2ef19",
+      "words": 544
+    },
+    {
+      "id": "008-03",
+      "title": "Which Way Does the Water Run Through Haulover Canal?",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-03.txt",
+      "audio": "audio/008-03.mp3",
+      "sha256": "997a7b0659f9e4e1d1608a1da11266cc239cea5736d96772cc3f470dcf99eee5",
+      "words": 517
+    },
+    {
+      "id": "008-04",
+      "title": "The Oyster Reefs of Mosquito Lagoon",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-04.txt",
+      "audio": "audio/008-04.mp3",
+      "sha256": "3a52238341482f3d91ffe1962fc8e5e6a377c87d1a8319e0d912ba534735e5b2",
+      "words": 724
+    },
+    {
+      "id": "008-05",
+      "title": "The Shell Roads of Oak Hill and the Mounds at Seminole Rest",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-05.txt",
+      "audio": "audio/008-05.mp3",
+      "sha256": "841b4cc4a4794f3dbc5e9a32e32c91f25df681b70b9d0a4f3f27f463dddfad9d",
+      "words": 569
+    },
+    {
+      "id": "008-06",
+      "title": "The Steamboat Landings at Eldora and the View from Turtle Mound",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-06.txt",
+      "audio": "audio/008-06.mp3",
+      "sha256": "7f0fc7991b11b0931941005b9556aa85547b7e1b847a29456865b734c7e769ec",
+      "words": 585
+    },
+    {
+      "id": "008-07",
+      "title": "Through the Marshes of Indian River North to Edgewater",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-07.txt",
+      "audio": "audio/008-07.mp3",
+      "sha256": "85dc083d4069ba3c9425846a968c3daacfad451b52ba70d944fffb4e7237d541",
+      "words": 562
+    },
+    {
+      "id": "008-08",
+      "title": "The Indigo Colony at New Smyrna and the Road to St. Augustine",
+      "source": "manuscript/008.md",
+      "transcript": "narration/transcripts/008-08.txt",
+      "audio": "audio/008-08.mp3",
+      "sha256": "57dd3375fc962be27d8ab61be89c0ecc8ee6134daa83bf9f0313a0bbb29292ae",
+      "words": 714
     }
   ]
 }
