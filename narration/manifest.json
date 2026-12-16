@@ -107,6 +107,60 @@
       "audio": "audio/002-06.mp3",
       "sha256": "6114b126289bca79222f6456310539fd6544fb2f6bd26d9ee8c2b10dcacb3611",
       "words": 473
+    },
+    {
+      "id": "003-01",
+      "title": "Letters from Eden on the Indian River",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-01.txt",
+      "audio": "audio/003-01.mp3",
+      "sha256": "2e53023f8f0e9a819e10668dd85b06a0e32445d26babdc9646c96189e5d78b69",
+      "words": 516
+    },
+    {
+      "id": "003-02",
+      "title": "The Freshwater Marshes Behind Indian River Drive",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-02.txt",
+      "audio": "audio/003-02.mp3",
+      "sha256": "378655a2088e0b947a91332cc69f0728f1be90d9d9c2996e1e78aa1a9a2666ac",
+      "words": 473
+    },
+    {
+      "id": "003-03",
+      "title": "The Sea Turtles of the St. Lucie Nuclear Plant",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-03.txt",
+      "audio": "audio/003-03.mp3",
+      "sha256": "f020d3284025be5259baa7358f6c9ef3c1cf2ae58c41e6a509fd89d08ea734b4",
+      "words": 593
+    },
+    {
+      "id": "003-04",
+      "title": "The Army Post That Gave Fort Pierce Its Name",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-04.txt",
+      "audio": "audio/003-04.mp3",
+      "sha256": "40602edf346add4e1f0b1141254bda63bd2afc91514b762576bfd79c9f5fe193",
+      "words": 459
+    },
+    {
+      "id": "003-05",
+      "title": "The Islands That Shelter Fort Pierce City Marina",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-05.txt",
+      "audio": "audio/003-05.mp3",
+      "sha256": "249bf49e315faa181fd97cb25ae84377858237749612a6322adad7924ba02265",
+      "words": 394
+    },
+    {
+      "id": "003-06",
+      "title": "How Fort Pierce Inlet Opened to the Atlantic in 1921",
+      "source": "manuscript/003.md",
+      "transcript": "narration/transcripts/003-06.txt",
+      "audio": "audio/003-06.mp3",
+      "sha256": "0cf7c1a01f301a1a3b396910500d83d97a85e42fbc944815272d5bceb5830971",
+      "words": 609
     }
   ]
 }
