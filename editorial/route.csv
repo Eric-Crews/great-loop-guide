@@ -1,0 +1,201 @@
+sequence,volume,book_id,book,chapter_in_book,title,start,end,alignment_status
+1,I · Following Spring North,01,Florida’s Atlantic Coast,1,A House with a Long Dock,Stuart waterfront,St. Lucie Crossroads,proposed
+2,I · Following Spring North,01,Florida’s Atlantic Coast,2,The Other Side of Hutchinson Island,St. Lucie Crossroads,Jensen Beach,proposed
+3,I · Following Spring North,01,Florida’s Atlantic Coast,3,A Harbor Cut Through Sand,Jensen Beach,Fort Pierce Inlet,proposed
+4,I · Following Spring North,01,Florida’s Atlantic Coast,4,Islands Made of Dredge Spoil,Fort Pierce Inlet,Vero Beach,proposed
+5,I · Following Spring North,01,Florida’s Atlantic Coast,5,The Lagoon’s Open Windows,Vero Beach,Sebastian Inlet reach,proposed
+6,I · Following Spring North,01,Florida’s Atlantic Coast,6,The Town at the End of the Wharf,Sebastian Inlet reach,Cocoa,proposed
+7,I · Following Spring North,01,Florida’s Atlantic Coast,7,A Refuge in the Shadow of Rockets,Cocoa,Titusville,proposed
+8,I · Following Spring North,01,Florida’s Atlantic Coast,8,The Shells of Mosquito Lagoon,Titusville,New Smyrna Beach,proposed
+9,I · Following Spring North,01,Florida’s Atlantic Coast,9,A Fort Made of Shell,New Smyrna Beach,St. Augustine,proposed
+10,I · Following Spring North,01,Florida’s Atlantic Coast,10,Where the Mills Meet the Shrimp Boats,St. Augustine,Fernandina Beach,proposed
+11,I · Following Spring North,02,The Georgia Lowcountry,1,The Sea Islands of the Gullah Geechee,Fernandina Beach,Cumberland Sound north end,proposed
+12,I · Following Spring North,02,The Georgia Lowcountry,2,The Private Lives of Barrier Islands,Cumberland Sound north end,Jekyll Creek,proposed
+13,I · Following Spring North,02,The Georgia Lowcountry,3,The Shipyards Beyond the Sound,Jekyll Creek,St. Simons Sound,proposed
+14,I · Following Spring North,02,The Georgia Lowcountry,4,Where the Altamaha Spreads Out,St. Simons Sound,Doboy Sound,proposed
+15,I · Following Spring North,02,The Georgia Lowcountry,5,An Island Seen Across the Grass,Doboy Sound,St. Catherines Sound,proposed
+16,I · Following Spring North,02,The Georgia Lowcountry,6,The Port Beyond the Bend,St. Catherines Sound,Savannah River crossing,proposed
+17,I · Following Spring North,03,The South Carolina Coast,1,The Tide at Daufuskie,Savannah River crossing,Calibogue Sound,proposed
+18,I · Following Spring North,03,The South Carolina Coast,2,A School on the Sea Islands,Calibogue Sound,Beaufort SC,proposed
+19,I · Following Spring North,03,The South Carolina Coast,3,The Rivers of the ACE Basin,Beaufort SC,St. Helena Sound,proposed
+20,I · Following Spring North,03,The South Carolina Coast,4,A Field with a Tide Gate,St. Helena Sound,Wadmalaw Sound,proposed
+21,I · Following Spring North,03,The South Carolina Coast,5,The Pilots of the Bar,Wadmalaw Sound,Charleston Harbor,proposed
+22,I · Following Spring North,03,The South Carolina Coast,6,A Lighthouse Among the Oyster Beds,Charleston Harbor,McClellanville reach,proposed
+23,I · Following Spring North,03,The South Carolina Coast,7,The Rice Coast at Winyah Bay,McClellanville reach,Georgetown SC,proposed
+24,I · Following Spring North,03,The South Carolina Coast,8,Black Water and the Long Cut,Georgetown SC,Little River,proposed
+25,I · Following Spring North,04,The North Carolina Sounds,1,A Town of River Pilots,Little River,Southport,proposed
+26,I · Following Spring North,04,The North Carolina Sounds,2,Snow’s Cut,Southport,Carolina Beach Inlet reach,proposed
+27,I · Following Spring North,04,The North Carolina Sounds,3,The Sound Behind the Beach,Carolina Beach Inlet reach,Wrightsville Beach,proposed
+28,I · Following Spring North,04,The North Carolina Sounds,4,The Moving Edge of Topsail,Wrightsville Beach,Surf City,proposed
+29,I · Following Spring North,04,The North Carolina Sounds,5,A River Through the Hammocks,Surf City,Swansboro,proposed
+30,I · Following Spring North,04,The North Carolina Sounds,6,The Shipwright’s Eye,Swansboro,Beaufort NC,proposed
+31,I · Following Spring North,04,The North Carolina Sounds,7,The Canal Through the Pines,Beaufort NC,Adams Creek mouth on the Neuse,proposed
+32,I · Following Spring North,04,The North Carolina Sounds,8,Where the Neuse Widens,Adams Creek mouth on the Neuse,Bay River,proposed
+33,I · Following Spring North,04,The North Carolina Sounds,9,A Town on the Pungo,Bay River,Belhaven,proposed
+34,I · Following Spring North,04,The North Carolina Sounds,10,Thirty Miles of Cypress and Canal,Belhaven,Alligator River bridge reach,proposed
+35,I · Following Spring North,04,The North Carolina Sounds,11,Across Albemarle Sound,Alligator River bridge reach,Coinjock,proposed
+36,I · Following Spring North,04,The North Carolina Sounds,12,From the North Landing to the Navy Yard,Coinjock,Norfolk,proposed
+37,I · Following Spring North,05,Chesapeake Bay,1,The Roads Where Ironclads Met,Norfolk,Hampton Roads mouth,proposed
+38,I · Following Spring North,05,Chesapeake Bay,2,The Water Gate to Yorktown,Hampton Roads mouth,York River mouth,proposed
+39,I · Following Spring North,05,Chesapeake Bay,3,The Oyster Country of the Middle Peninsula,York River mouth,Rappahannock mouth,proposed
+40,I · Following Spring North,05,Chesapeake Bay,4,A River Wide Enough for a Horizon,Rappahannock mouth,Potomac mouth,proposed
+41,I · Following Spring North,05,Chesapeake Bay,5,Lightkeepers of the Western Shore,Potomac mouth,Point No Point MD abeam,proposed
+42,I · Following Spring North,05,Chesapeake Bay,6,A Fleet in the Patuxent,Point No Point MD abeam,Solomons approach,proposed
+43,I · Following Spring North,05,Chesapeake Bay,7,The Work of a Skipjack,Solomons approach,Annapolis,proposed
+44,I · Following Spring North,05,Chesapeake Bay,8,The Span Above the Shipping Lane,Annapolis,Chesapeake Bay Bridge north side,proposed
+45,I · Following Spring North,05,Chesapeake Bay,9,Fresh Water at the Head of the Bay,Chesapeake Bay Bridge north side,Turkey Point,proposed
+46,I · Following Spring North,05,Chesapeake Bay,10,A Shortcut Across a Peninsula,Turkey Point,Chesapeake City,proposed
+47,I · Following Spring North,06,Delaware Bay & the Jersey Shore,1,A Canal Without Locks,Chesapeake City,Reedy Point,proposed
+48,I · Following Spring North,06,Delaware Bay & the Jersey Shore,2,The Light on the Shoal,Reedy Point,Ship John Shoal reach,proposed
+49,I · Following Spring North,06,Delaware Bay & the Jersey Shore,3,The Horseshoe Crabs of Delaware Bay,Ship John Shoal reach,Cape May,proposed
+50,I · Following Spring North,06,Delaware Bay & the Jersey Shore,4,A Boardwalk Seen from Sea,Cape May,Atlantic City,proposed
+51,I · Following Spring North,06,Delaware Bay & the Jersey Shore,5,The Watch at Barnegat,Atlantic City,Barnegat Inlet offshore,proposed
+52,I · Following Spring North,06,Delaware Bay & the Jersey Shore,6,The Surfmen’s Shore,Barnegat Inlet offshore,Manasquan Inlet offshore,proposed
+53,I · Following Spring North,06,Delaware Bay & the Jersey Shore,7,The Long Arm of Sand,Manasquan Inlet offshore,Sandy Hook,proposed
+54,I · Following Spring North,06,Delaware Bay & the Jersey Shore,8,Liberty from the Water,Sandy Hook,New York Harbor at the Battery,proposed
+55,II · The Inland Seas,07,The Hudson River,1,The Piers of Manhattan,New York Harbor at the Battery,George Washington Bridge,proposed
+56,II · The Inland Seas,07,The Hudson River,2,The Cliffs Across the River,George Washington Bridge,Tappan Zee,proposed
+57,II · The Inland Seas,07,The Hudson River,3,The Hudson Finds the Highlands,Tappan Zee,Bear Mountain Bridge,proposed
+58,II · The Inland Seas,07,The Hudson River,4,The Chain at West Point,Bear Mountain Bridge,Newburgh,proposed
+59,II · The Inland Seas,07,The Hudson River,5,Brick Yards and Blue Stone,Newburgh,Kingston,proposed
+60,II · The Inland Seas,07,The Hudson River,6,A Mountain Range in a Painter’s Frame,Kingston,Catskill,proposed
+61,II · The Inland Seas,07,The Hudson River,7,The Last of the Tide,Catskill,Waterford,proposed
+62,II · The Inland Seas,08,The Erie & Oswego Canals,1,A Staircase Beside the Falls,Waterford,Upper end of Waterford Flight,proposed
+63,II · The Inland Seas,08,The Erie & Oswego Canals,2,A Carry Around the Rapids,Upper end of Waterford Flight,Schenectady,proposed
+64,II · The Inland Seas,08,The Erie & Oswego Canals,3,The Mill Windows of the Mohawk,Schenectady,Amsterdam,proposed
+65,II · The Inland Seas,08,The Erie & Oswego Canals,4,A River Through the Rocks,Amsterdam,Little Falls,proposed
+66,II · The Inland Seas,08,The Erie & Oswego Canals,5,The Long Level and the Short Cut,Little Falls,Utica,proposed
+67,II · The Inland Seas,08,The Erie & Oswego Canals,6,The Carry Between Waters,Utica,Rome,proposed
+68,II · The Inland Seas,08,The Erie & Oswego Canals,7,Weather on Oneida Lake,Rome,Brewerton,proposed
+69,II · The Inland Seas,08,The Erie & Oswego Canals,8,The Westward Road We Leave,Brewerton,Three Rivers junction,proposed
+70,II · The Inland Seas,08,The Erie & Oswego Canals,9,The Descent to Ontario,Three Rivers junction,Oswego,proposed
+71,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,1,The Vanishing South Shore,Oswego,Mid-lake toward Main Duck Island,proposed
+72,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,2,Wrecks on the Limestone Shelf,Mid-lake toward Main Duck Island,Main Duck Island reach,proposed
+73,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,3,The Passage by Prince Edward County,Main Duck Island reach,Adolphus Reach entrance,proposed
+74,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,4,The Sheltered Side of the County,Adolphus Reach entrance,Picton Bay mouth,proposed
+75,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,5,The Long Bay of the Mohawks,Picton Bay mouth,Belleville,proposed
+76,II · The Inland Seas,09,Lake Ontario & the Bay of Quinte,6,Where the Trent Comes Down,Belleville,Trenton,proposed
+77,II · The Inland Seas,10,The Trent-Severn Waterway,1,The First Flight Up the Trent,Trenton,Frankford,proposed
+78,II · The Inland Seas,10,The Trent-Severn Waterway,2,The Bends Above the Locks,Frankford,Percy Reach,proposed
+79,II · The Inland Seas,10,The Trent-Severn Waterway,3,A Town Divided by Water,Percy Reach,Campbellford,proposed
+80,II · The Inland Seas,10,The Trent-Severn Waterway,4,The Narrow Way at Healey Falls,Campbellford,Hastings,proposed
+81,II · The Inland Seas,10,The Trent-Severn Waterway,5,The Harvest on the Lake,Hastings,Otonabee mouth on Rice Lake,proposed
+82,II · The Inland Seas,10,The Trent-Severn Waterway,6,The Weight of a Little Extra Water,Otonabee mouth on Rice Lake,Peterborough Lift Lock upper side,proposed
+83,II · The Inland Seas,10,The Trent-Severn Waterway,7,The Canoe Builders of the Otonabee,Peterborough Lift Lock upper side,Lakefield,proposed
+84,II · The Inland Seas,10,The Trent-Severn Waterway,8,A Lock Between Lakes,Lakefield,Bobcaygeon,proposed
+85,II · The Inland Seas,10,The Trent-Severn Waterway,9,The Mill Beside the Falls,Bobcaygeon,Fenelon Falls,proposed
+86,II · The Inland Seas,10,The Trent-Severn Waterway,10,Over the Summit at Balsam Lake,Fenelon Falls,Kirkfield lower side,proposed
+87,II · The Inland Seas,10,The Trent-Severn Waterway,11,The Fishing Weirs at the Narrows,Kirkfield lower side,Orillia,proposed
+88,II · The Inland Seas,10,The Trent-Severn Waterway,12,A Boat Goes Overland at Big Chute,Orillia,Port Severn,proposed
+89,II · The Inland Seas,11,Georgian Bay & the North Channel,1,The Sheltered Channels of the Shield,Port Severn,Honey Harbour,proposed
+90,II · The Inland Seas,11,Georgian Bay & the North Channel,2,A Cottage on Bare Rock,Honey Harbour,Fryingpan Island reach,proposed
+91,II · The Inland Seas,11,Georgian Bay & the North Channel,3,Timber on the Sound,Fryingpan Island reach,Parry Sound,proposed
+92,II · The Inland Seas,11,Georgian Bay & the North Channel,4,The Wind in a White Pine,Parry Sound,Snug Harbour approach,proposed
+93,II · The Inland Seas,11,Georgian Bay & the North Channel,5,A Barrel Above the Rocks,Snug Harbour approach,Pointe au Baril,proposed
+94,II · The Inland Seas,11,Georgian Bay & the North Channel,6,The Sawmill at the Mouth of the Magnetawan,Pointe au Baril,Byng Inlet,proposed
+95,II · The Inland Seas,11,Georgian Bay & the North Channel,7,The French River Canoe Road,Byng Inlet,Bustard Islands,proposed
+96,II · The Inland Seas,11,Georgian Bay & the North Channel,8,White Quartzite Above the Channel,Bustard Islands,Killarney,proposed
+97,II · The Inland Seas,11,Georgian Bay & the North Channel,9,The Bridge That Swings for Boats,Killarney,Little Current,proposed
+98,II · The Inland Seas,11,Georgian Bay & the North Channel,10,The Pink Stone of the North Channel,Little Current,Benjamin Islands,proposed
+99,II · The Inland Seas,11,Georgian Bay & the North Channel,11,Where the Log Drives Ended,Benjamin Islands,Spanish River mouth,proposed
+100,II · The Inland Seas,11,Georgian Bay & the North Channel,12,A Timber Town Looks Out to the Islands,Spanish River mouth,Blind River,proposed
+101,II · The Inland Seas,11,Georgian Bay & the North Channel,13,The North Shore Fishery,Blind River,Thessalon,proposed
+102,II · The Inland Seas,11,Georgian Bay & the North Channel,14,The Freighters from Superior,Thessalon,DeTour Passage,proposed
+103,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,1,A Boat Shed Among the Cedars,DeTour Passage,Les Cheneaux approaches,proposed
+104,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,2,The Fur Trade at the Straits,Les Cheneaux approaches,Mackinac Island,proposed
+105,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,3,Two Peninsulas and a Span,Mackinac Island,Mackinac Bridge,proposed
+106,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,4,An Island Kingdom,Mackinac Bridge,Beaver Island,proposed
+107,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,5,The Outlet of Round Lake,Beaver Island,Charlevoix,proposed
+108,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,6,Two Arms of a Glacial Bay,Charlevoix,Grand Traverse Bay mouth,proposed
+109,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,7,The Nets at Fishtown,Grand Traverse Bay mouth,Leland,proposed
+110,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,8,The Sand Above the Manitou Passage,Leland,Frankfort,proposed
+111,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,9,A Lumber Port Between Piers,Frankfort,Manistee,proposed
+112,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,10,The Railroad Goes to Sea,Manistee,Ludington,proposed
+113,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,11,The Lake Behind the Dunes,Ludington,Muskegon,proposed
+114,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,12,The River Between the Pier Lights,Muskegon,Grand Haven,proposed
+115,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,13,A Fruit Belt Facing West,Grand Haven,South Haven,proposed
+116,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,14,The Twin Cities of the St. Joseph,South Haven,St. Joseph,proposed
+117,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,15,A Mill Coast Beyond the Dunes,St. Joseph,Michigan City,proposed
+118,II · The Inland Seas,12,The Straits of Mackinac & Lake Michigan,16,A City on the Waterline,Michigan City,Chicago Harbor Lock,proposed
+119,III · The Great Rivers,13,The Chicago & Illinois Waterways,1,The Branches of a River Running Backward,Chicago Harbor Lock,Wolf Point,proposed
+120,III · The Great Rivers,13,The Chicago & Illinois Waterways,2,What the Stockyards Left in the Water,Wolf Point,Bubbly Creek mouth,proposed
+121,III · The Great Rivers,13,The Chicago & Illinois Waterways,3,The Sanitary Canal,Bubbly Creek mouth,Lockport,proposed
+122,III · The Great Rivers,13,The Chicago & Illinois Waterways,4,Bridges of the Des Plaines,Lockport,Joliet,proposed
+123,III · The Great Rivers,13,The Chicago & Illinois Waterways,5,Where the Kankakee Comes In,Joliet,Illinois River head,proposed
+124,III · The Great Rivers,13,The Chicago & Illinois Waterways,6,The Old Canal Beside the River,Illinois River head,Morris,proposed
+125,III · The Great Rivers,13,The Chicago & Illinois Waterways,7,The Fox at the Bluffs,Morris,Ottawa,proposed
+126,III · The Great Rivers,13,The Chicago & Illinois Waterways,8,A Canyon Country in Illinois,Ottawa,Starved Rock Lock lower side,proposed
+127,III · The Great Rivers,13,The Chicago & Illinois Waterways,9,A Lake in the River,Starved Rock Lock lower side,Peoria,proposed
+128,III · The Great Rivers,13,The Chicago & Illinois Waterways,10,The Backwaters of the Illinois,Peoria,Havana,proposed
+129,III · The Great Rivers,13,The Chicago & Illinois Waterways,11,A Ferry Town in Flood Country,Havana,Beardstown,proposed
+130,III · The Great Rivers,13,The Chicago & Illinois Waterways,12,The River Beneath the Bluffs,Beardstown,Grafton,proposed
+131,III · The Great Rivers,14,The Mississippi & Ohio Rivers,1,The Limestone Wall,Grafton,Alton,proposed
+132,III · The Great Rivers,14,The Mississippi & Ohio Rivers,2,Two Colors of Water,Alton,Missouri River mouth,proposed
+133,III · The Great Rivers,14,The Mississippi & Ohio Rivers,3,The Levee Beneath the Arch,Missouri River mouth,St. Louis riverfront,proposed
+134,III · The Great Rivers,14,The Mississippi & Ohio Rivers,4,The Lead Country Landing,St. Louis riverfront,Herculaneum reach,proposed
+135,III · The Great Rivers,14,The Mississippi & Ohio Rivers,5,A Bridge to the Bottomlands,Herculaneum reach,Chester,proposed
+136,III · The Great Rivers,14,The Mississippi & Ohio Rivers,6,A Town Behind a Floodwall,Chester,Cape Girardeau,proposed
+137,III · The Great Rivers,14,The Mississippi & Ohio Rivers,7,The Upstream Turn,Cape Girardeau,Cairo confluence,proposed
+138,III · The Great Rivers,14,The Mississippi & Ohio Rivers,8,The Wickets at Olmsted,Cairo confluence,Olmsted Locks,proposed
+139,III · The Great Rivers,14,The Mississippi & Ohio Rivers,9,The Fort on the Ohio,Olmsted Locks,Metropolis,proposed
+140,III · The Great Rivers,14,The Mississippi & Ohio Rivers,10,A Port at the Mouth of the Tennessee,Metropolis,Paducah,proposed
+141,III · The Great Rivers,15,The Tennessee River,1,Against the Tennessee,Paducah,Kentucky Dam lower approach,proposed
+142,III · The Great Rivers,15,The Tennessee River,2,The River Rises Around the Boat,Kentucky Dam lower approach,Kentucky Dam upper side,proposed
+143,III · The Great Rivers,15,The Tennessee River,3,A Town Under the Lake,Kentucky Dam upper side,Approach to the former Birmingham townsite,proposed
+144,III · The Great Rivers,15,The Tennessee River,4,The Drowned Valley,Approach to the former Birmingham townsite,Eggners Ferry Bridge,proposed
+145,III · The Great Rivers,15,The Tennessee River,5,The Land Between the Rivers,Eggners Ferry Bridge,Paris Landing,proposed
+146,III · The Great Rivers,15,The Tennessee River,6,A Railroad at the Water’s Edge,Paris Landing,New Johnsonville,proposed
+147,III · The Great Rivers,15,The Tennessee River,7,The Return of the Riverbanks,New Johnsonville,Perryville,proposed
+148,III · The Great Rivers,15,The Tennessee River,8,A Landing in Wartime,Perryville,Savannah TN,proposed
+149,III · The Great Rivers,15,The Tennessee River,9,The Climb Past Shiloh,Savannah TN,Pickwick Lake at Yellow Creek,proposed
+150,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,1,The Valley of Yellow Creek,Pickwick Lake at Yellow Creek,Divide Cut north entrance,proposed
+151,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,2,Through the Divide,Divide Cut north entrance,Bay Springs Lake,proposed
+152,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,3,The First Long Drop,Bay Springs Lake,Whitten Lock lower side,proposed
+153,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,4,A Staircase Down the Canal,Whitten Lock lower side,Fulton,proposed
+154,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,5,Where the Canal Finds the River,Fulton,Amory,proposed
+155,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,6,An Old Bend in the Tombigbee,Amory,Aberdeen,proposed
+156,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,7,The River Beyond the Cutoff,Aberdeen,Columbus,proposed
+157,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,8,A Floodplain of Backwaters,Columbus,Aliceville Lake,proposed
+158,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,9,The Snagboat’s Trade,Aliceville Lake,Gainesville,proposed
+159,III · The Great Rivers,16,The Tennessee-Tombigbee Waterway,10,The White Bluffs at the Forks,Gainesville,Demopolis,proposed
+160,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,1,The Combined Current,Demopolis,Demopolis Lock lower side,proposed
+161,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,2,The Long Woods of the Lower River,Demopolis Lock lower side,Bashi Creek,proposed
+162,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,3,A Landing on a Lonely Bend,Bashi Creek,Bobby’s Fish Camp reach,proposed
+163,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,4,The Last Lock Before Salt Water,Bobby’s Fish Camp reach,Coffeeville Lock lower side,proposed
+164,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,5,A River Through the Timberlands,Coffeeville Lock lower side,Jackson AL river crossing,proposed
+165,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,6,Two Rivers Make the Mobile,Jackson AL river crossing,Alabama River confluence,proposed
+166,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,7,A Forest Divided by Channels,Alabama River confluence,North tip of Twelve Mile Island,proposed
+167,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,8,The Delta Gives Way to Industry,North tip of Twelve Mile Island,Cochrane bridge,proposed
+168,III · The Great Rivers,17,The Black Warrior-Tombigbee & Mobile Rivers,9,Ships Bound for the Gulf,Cochrane bridge,Mobile waterfront,proposed
+169,IV · The Gulf Passage,18,The Emerald Coast,1,The Bay Beyond the Shipyards,Mobile waterfront,Mobile Bay ICW junction,proposed
+170,IV · The Gulf Passage,18,The Emerald Coast,2,The Cut Behind the Beach,Mobile Bay ICW junction,Wolf Bay,proposed
+171,IV · The Gulf Passage,18,The Emerald Coast,3,Sand Across a State Line,Wolf Bay,Perdido Key,proposed
+172,IV · The Gulf Passage,18,The Emerald Coast,4,A Deep Harbor Behind White Sand,Perdido Key,Pensacola Bay,proposed
+173,IV · The Gulf Passage,18,The Emerald Coast,5,The Long Shelter of Santa Rosa Island,Pensacola Bay,Navarre,proposed
+174,IV · The Gulf Passage,18,The Emerald Coast,6,The Narrows at the Sound’s End,Navarre,Fort Walton Beach,proposed
+175,IV · The Gulf Passage,18,The Emerald Coast,7,A River Stains the Bay,Fort Walton Beach,Choctawhatchee Bay east end,proposed
+176,IV · The Gulf Passage,18,The Emerald Coast,8,The Canal to West Bay,Choctawhatchee Bay east end,Panama City,proposed
+177,IV · The Gulf Passage,18,The Emerald Coast,9,The River That Fed an Oyster Town,Panama City,Apalachicola,proposed
+178,IV · The Gulf Passage,18,The Emerald Coast,10,A Harbor Full of Weather,Apalachicola,Carrabelle,proposed
+179,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,1,The Last Line of Pines,Carrabelle,East Pass off Dog Island,proposed
+180,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,2,The Hours Without a Shore,East Pass off Dog Island,Mid-Gulf on the direct crossing,proposed
+181,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,3,A Light on the Far Side,Mid-Gulf on the direct crossing,Anclote Key,proposed
+182,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,4,The Sponge Boats of Tarpon Springs,Anclote Key,Anclote River mouth,proposed
+183,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,5,The Sand That Moves Between Passes,Anclote River mouth,Clearwater,proposed
+184,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,6,An Opening Made by a Storm,Clearwater,Johns Pass,proposed
+185,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,7,The Pilots Beneath the Skyway,Johns Pass,Lower Tampa Bay,proposed
+186,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,8,A Fishing Village on the Bay,Lower Tampa Bay,Anna Maria Sound,proposed
+187,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,9,The Islands Sheltering Sarasota Bay,Anna Maria Sound,Sarasota,proposed
+188,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,10,A Waterway Through Town,Sarasota,Venice,proposed
+189,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,11,The Grass Beds of the Shallows,Venice,Lemon Bay,proposed
+190,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,12,The Phosphate Docks of Boca Grande,Lemon Bay,Gasparilla Sound,proposed
+191,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,13,The Shell Islands of the Calusa,Gasparilla Sound,Pine Island Sound,proposed
+192,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,14,Where the River Meets the Mangroves,Pine Island Sound,Caloosahatchee mouth,proposed
+193,IV · The Gulf Passage,19,The Gulf Crossing & Florida’s West Coast,15,The Winter Estates Along the River,Caloosahatchee mouth,Fort Myers,proposed
+194,IV · The Gulf Passage,20,The Okeechobee Waterway,1,The Inland Turn,Fort Myers,Franklin Lock upper side,proposed
+195,IV · The Gulf Passage,20,The Okeechobee Waterway,2,The Cattle Country Along the Caloosahatchee,Franklin Lock upper side,LaBelle,proposed
+196,IV · The Gulf Passage,20,The Okeechobee Waterway,3,The River Behind the Dike,LaBelle,Moore Haven,proposed
+197,IV · The Gulf Passage,20,The Okeechobee Waterway,4,The Sugar Shore,Moore Haven,Clewiston channel junction,proposed
+198,IV · The Gulf Passage,20,The Okeechobee Waterway,5,An Inland Horizon,Clewiston channel junction,Port Mayaca,proposed
+199,IV · The Gulf Passage,20,The Okeechobee Waterway,6,The Canal to the Atlantic,Port Mayaca,St. Lucie Lock lower side,proposed
+200,IV · The Gulf Passage,20,The Okeechobee Waterway,7,Crossing Your Wake,St. Lucie Lock lower side,Stuart waterfront,proposed

@@ -1,0 +1,112 @@
+{
+  "tracks": [
+    {
+      "id": "000-01",
+      "title": "An Island in America",
+      "source": "manuscript/000.md",
+      "transcript": "narration/transcripts/000-01.txt",
+      "audio": "audio/000-01.mp3",
+      "sha256": "c71e5b0b5420c603be8e67e847093c60155c3601dd9dfd776c1873a9785d59c4",
+      "words": 884
+    },
+    {
+      "id": "000-02",
+      "title": "Crossing Your Wake on the Great Loop",
+      "source": "manuscript/000.md",
+      "transcript": "narration/transcripts/000-02.txt",
+      "audio": "audio/000-02.mp3",
+      "sha256": "267673d8ae8aa9479f9ec7f655aea2359ca321800e74dc8cec04fc218540d52f",
+      "words": 518
+    },
+    {
+      "id": "001-01",
+      "title": "Leaving Stuart on the St. Lucie River",
+      "source": "manuscript/001.md",
+      "transcript": "narration/transcripts/001-01.txt",
+      "audio": "audio/001-01.mp3",
+      "sha256": "f093eff7da3e08892893df8141e78f505c3fbd3f8ba7793752ce16d7bc89c9fb",
+      "words": 254
+    },
+    {
+      "id": "001-02",
+      "title": "Stuart’s Pineapple Trade and the Florida East Coast Railway",
+      "source": "manuscript/001.md",
+      "transcript": "narration/transcripts/001-02.txt",
+      "audio": "audio/001-02.mp3",
+      "sha256": "2e7d961c45dd9cf072ab0f0cb76bc9324ffbe65475eed53e00764bba9c6e0a5b",
+      "words": 215
+    },
+    {
+      "id": "001-03",
+      "title": "The Oyster Reefs of Sewall’s Point",
+      "source": "manuscript/001.md",
+      "transcript": "narration/transcripts/001-03.txt",
+      "audio": "audio/001-03.mp3",
+      "sha256": "72f9b39794627c00141a016ee07627cd85020d1905a92e3cc71bbe5885c323cf",
+      "words": 278
+    },
+    {
+      "id": "001-04",
+      "title": "The St. Lucie Crossroads and Two Waterway Mileages",
+      "source": "manuscript/001.md",
+      "transcript": "narration/transcripts/001-04.txt",
+      "audio": "audio/001-04.mp3",
+      "sha256": "624c6b0ca846a4bb71cb4254953ab8d402d19526ac6a7cd20497f048fe76f313",
+      "words": 314
+    },
+    {
+      "id": "002-01",
+      "title": "Where the St. Lucie River Meets the Indian River Lagoon",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-01.txt",
+      "audio": "audio/002-01.mp3",
+      "sha256": "df9c4effd32745386881f20424681c8920e71340ca0106705ff6c26597b222bb",
+      "words": 453
+    },
+    {
+      "id": "002-02",
+      "title": "The House of Refuge at Gilbert’s Bar on Hutchinson Island",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-02.txt",
+      "audio": "audio/002-02.mp3",
+      "sha256": "7db38d75bc71340d0e57ad3984663d9dd9be01a96ce1988d30c87c0c4671e841",
+      "words": 430
+    },
+    {
+      "id": "002-03",
+      "title": "The Indian River Bridge and the Channel to Jensen Beach",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-03.txt",
+      "audio": "audio/002-03.mp3",
+      "sha256": "50b16b45e6a5a4197ce97db2478807e84c6ad0d6a86c9dd93af7e65d04b21d03",
+      "words": 409
+    },
+    {
+      "id": "002-04",
+      "title": "The Underwater Meadows of the Indian River Lagoon",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-04.txt",
+      "audio": "audio/002-04.mp3",
+      "sha256": "5df9d0685e7b20363efa1e7bf53a41dd656d7133e6154e77c10ebd263d1b84da",
+      "words": 462
+    },
+    {
+      "id": "002-05",
+      "title": "Mount Elizabeth and the Houses of Indian RiverSide Park",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-05.txt",
+      "audio": "audio/002-05.mp3",
+      "sha256": "f04dff9da16db9eeec1469eaa507988f743fbef6f81d9019d6cc92c709aeb221",
+      "words": 517
+    },
+    {
+      "id": "002-06",
+      "title": "How Jensen Beach Got a Bridge to the Atlantic",
+      "source": "manuscript/002.md",
+      "transcript": "narration/transcripts/002-06.txt",
+      "audio": "audio/002-06.mp3",
+      "sha256": "6114b126289bca79222f6456310539fd6544fb2f6bd26d9ee8c2b10dcacb3611",
+      "words": 473
+    }
+  ]
+}
