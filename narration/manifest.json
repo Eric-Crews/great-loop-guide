@@ -701,6 +701,78 @@
       "audio": "audio/011-07.mp3",
       "sha256": "e114adfaaecf86eab01cb422a31e1559e645a3151bf0980357ae92ee910ecf38",
       "words": 804
+    },
+    {
+      "id": "012-01",
+      "title": "A Swimming Pool in the Woods at Plum Orchard",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-01.txt",
+      "audio": "audio/012-01.mp3",
+      "sha256": "6b594747014a9048b82f40b7cd37753f22dd3c86bd0dfad2cd97418aff939e63",
+      "words": 560
+    },
+    {
+      "id": "012-02",
+      "title": "How the Atlantic Prunes the Live Oaks of Cumberland Island",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-02.txt",
+      "audio": "audio/012-02.mp3",
+      "sha256": "2699ac011b77c574ed44c8210c5952b292310661b9f5207d2d0be999309af6b0",
+      "words": 611
+    },
+    {
+      "id": "012-03",
+      "title": "The Horse-Drawn Railroad from Cumberland Wharf to the Beach",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-03.txt",
+      "audio": "audio/012-03.mp3",
+      "sha256": "6a939849f600d06c66e40746c053c02f424bf3c191aeaba6a8db8710ef44bb2c",
+      "words": 501
+    },
+    {
+      "id": "012-04",
+      "title": "Five Acres and a Church at the Settlement on Cumberland Island",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-04.txt",
+      "audio": "audio/012-04.mp3",
+      "sha256": "ec006538ecb557415944523e0916a0436034c491d2c579e0cd8b298543025073",
+      "words": 550
+    },
+    {
+      "id": "012-05",
+      "title": "The Returning Loggerheads of Little Cumberland Island",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-05.txt",
+      "audio": "audio/012-05.mp3",
+      "sha256": "0ba0c0f71fb2e6eed517354171d87830219a5f53c989a6412ef61c553876d3b4",
+      "words": 709
+    },
+    {
+      "id": "012-06",
+      "title": "Why the Intracoastal Waterway Turns Toward the Atlantic at St. Andrew Sound",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-06.txt",
+      "audio": "audio/012-06.mp3",
+      "sha256": "43ea3fcf999d8b6dbdab69e190f95f43a9235854b4b2712e3a0be9f5764b249e",
+      "words": 570
+    },
+    {
+      "id": "012-07",
+      "title": "The Boy Who Came Ashore from the Wanderer on Jekyll Island",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-07.txt",
+      "audio": "audio/012-07.mp3",
+      "sha256": "64f829f0c9ed33895d27697e3a09a2f481c8476a6b94d192726656e7becc068d",
+      "words": 514
+    },
+    {
+      "id": "012-08",
+      "title": "How the South End of Jekyll Island Grows",
+      "source": "manuscript/012.md",
+      "transcript": "narration/transcripts/012-08.txt",
+      "audio": "audio/012-08.mp3",
+      "sha256": "fd549ea9042e9a78a77cae167d9920553840b531c5cbd48c2e0cbebf45654b14",
+      "words": 538
     }
   ]
 }
