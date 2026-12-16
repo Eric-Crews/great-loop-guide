@@ -638,6 +638,69 @@
       "audio": "audio/010-10.mp3",
       "sha256": "c03306fba1a5bfe7d121d799a4cf4c5c5c35db8037098cd253bed5c2920b6b5d",
       "words": 734
+    },
+    {
+      "id": "011-01",
+      "title": "The Lighthouse That Came to Fernandina Beach from Georgia",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-01.txt",
+      "audio": "audio/011-01.mp3",
+      "sha256": "0e1213105c17db0f629e38fd38517df952af426f533d683af13a8e2e731a5891",
+      "words": 528
+    },
+    {
+      "id": "011-02",
+      "title": "Crossing the St. Marys River into Gullah Geechee Country",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-02.txt",
+      "audio": "audio/011-02.mp3",
+      "sha256": "39130608715f929e625249d8ad2e528df03d92a84e349c01b2bd4dc9dd40ef14",
+      "words": 698
+    },
+    {
+      "id": "011-03",
+      "title": "The Families Who Left Cumberland Island by Sea in 1815",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-03.txt",
+      "audio": "audio/011-03.mp3",
+      "sha256": "171cf20a41f07d499d55ba5f96fb3e34ca34c48042c96efb2796569d6f62e113",
+      "words": 597
+    },
+    {
+      "id": "011-04",
+      "title": "What Came Ashore at the Dungeness Dock on Cumberland Island",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-04.txt",
+      "audio": "audio/011-04.mp3",
+      "sha256": "ddf3aedb1c224f1331136b240679966e93c3fd7cfe2cf3f04d99632e225bd194",
+      "words": 542
+    },
+    {
+      "id": "011-05",
+      "title": "How the Tide Brings White Shrimp into the Georgia Salt Marsh",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-05.txt",
+      "audio": "audio/011-05.mp3",
+      "sha256": "02212bcbbe71d4447de3ae0c0320f0ea597a7529b1fabf76d151d7e6457c36b7",
+      "words": 521
+    },
+    {
+      "id": "011-06",
+      "title": "The Handmade Fishing Nets of the Gullah Geechee Coast",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-06.txt",
+      "audio": "audio/011-06.mp3",
+      "sha256": "698097cd005c3b2c5f3f46a4e06ca2298cc6c16f215c459307c61fce4a66a31e",
+      "words": 588
+    },
+    {
+      "id": "011-07",
+      "title": "The Rowing Songs of Georgia’s Sea Islands",
+      "source": "manuscript/011.md",
+      "transcript": "narration/transcripts/011-07.txt",
+      "audio": "audio/011-07.mp3",
+      "sha256": "e114adfaaecf86eab01cb422a31e1559e645a3151bf0980357ae92ee910ecf38",
+      "words": 804
     }
   ]
 }
