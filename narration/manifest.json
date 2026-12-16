@@ -773,6 +773,78 @@
       "audio": "audio/012-08.mp3",
       "sha256": "fd549ea9042e9a78a77cae167d9920553840b531c5cbd48c2e0cbebf45654b14",
       "words": 538
+    },
+    {
+      "id": "013-01",
+      "title": "The Drawbridge That Held Up the Trip to Jekyll Island",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-01.txt",
+      "audio": "audio/013-01.mp3",
+      "sha256": "937a2484289e5f429c99b4a54727a1ca6c34bed5758d678e50ee524db6fc7c5c",
+      "words": 528
+    },
+    {
+      "id": "013-02",
+      "title": "The November Duck Hunt at the Jekyll Island Club",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-02.txt",
+      "audio": "audio/013-02.mp3",
+      "sha256": "6db93367b2d37e61734583da6f3387028948c8f8763169aa8105ff9915f6616e",
+      "words": 803
+    },
+    {
+      "id": "013-03",
+      "title": "The People Who Lived on Pier Road and Looked After Hollybourne Cottage",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-03.txt",
+      "audio": "audio/013-03.mp3",
+      "sha256": "dd528d8b3a473fc44ad01182d62f70661f83a50d970ce51fff57c7bbb25da6e4",
+      "words": 594
+    },
+    {
+      "id": "013-04",
+      "title": "Where the Mud from Jekyll Creek Went",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-04.txt",
+      "audio": "audio/013-04.mp3",
+      "sha256": "ba34c01a5f81251025099350d1c7b3ee83406ca6149e81bc594ac17d69950974",
+      "words": 601
+    },
+    {
+      "id": "013-05",
+      "title": "Where Jekyll Creek Meets the Ships Going into Brunswick",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-05.txt",
+      "audio": "audio/013-05.mp3",
+      "sha256": "8eea1a9bd886252458388b3eb4ab22fac3cf067f588b6900304e9317fdb7b7ce",
+      "words": 572
+    },
+    {
+      "id": "013-06",
+      "title": "The Women Who Built Liberty Ships on the Brunswick River",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-06.txt",
+      "audio": "audio/013-06.mp3",
+      "sha256": "f79706cb95eb37c7dd1eaa8bd2a694049c7d21ea87225f89c4f07c9750ab8cbc",
+      "words": 710
+    },
+    {
+      "id": "013-07",
+      "title": "Two December Launchings at the Brunswick Shipyard",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-07.txt",
+      "audio": "audio/013-07.mp3",
+      "sha256": "b68e49e6db2d7634e464a2746919e9786668ba7e4d645e3017fde52a94962a4b",
+      "words": 413
+    },
+    {
+      "id": "013-08",
+      "title": "A Minute of Light on St. Simons Sound",
+      "source": "manuscript/013.md",
+      "transcript": "narration/transcripts/013-08.txt",
+      "audio": "audio/013-08.mp3",
+      "sha256": "16c51c6626951367165205ef8b90e01140c7c9e9b059d7cd0244306c2b6812c0",
+      "words": 582
     }
   ]
 }
